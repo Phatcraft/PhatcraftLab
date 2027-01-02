@@ -1,0 +1,13 @@
+# PhatcraftLab .gitignore
+# Copyright 2026 Phatcraft
+
+# Binary folder
+bin/
+*.out
+
+# Certificate
+cert/
+*.pem
+
+# Lab config
+config*
